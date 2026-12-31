@@ -2,7 +2,7 @@
 # CI's PostgreSQL service runs the same pinned base (scripts/tests/test_database_image_pin.py),
 # so PostgreSQL and PostGIS behaviour is identical; only system packages and the
 # privilege-drop helper differ.
-FROM postgis/postgis:16-3.5-alpine@sha256:47e961a569fd52ff31f0fe205ed91eeab17d9f5fff6722e6d7ea6b588748b293
+FROM postgis/postgis:16-3.7-alpine@sha256:c0b558840d0973b53d4333d7f6314e202a144183c577c08d48c0cacff370d280
 
 # Apply Alpine security updates to packages inherited from the pinned base. PostgreSQL
 # and PostGIS are built from source under /usr/local, so apk does not change them.
